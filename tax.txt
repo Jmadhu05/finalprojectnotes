@@ -1,0 +1,29 @@
+inline 
+
+
+block element ko inline bana dega
+
+
+block
+
+inline block bana dega
+
+
+flex
+
+
+block element jitne uss container me honge unko inline krdega
+
+
+grid
+
+inline element ko block krdega jitne bhi inline element uss me honge
+
+
+inline-block 
+
+khud inline hojayega or uske child block hae toh block rhege or inline rhege
+
+none
+
+hidden krdega element ko a zA

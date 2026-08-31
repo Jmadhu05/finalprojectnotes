@@ -1,0 +1,38 @@
+Backend Setup for Rest API 
+
+python -m venv myenv
+
+activate the script 
+
+pip install django djangorestframework django-cors-headers
+
+django-admin startproject Backend
+
+cd Backend 
+
+python manage.py startapp products 
+
+setting me jaakr installed app me product ko add krte hae / register krte hae 
+saath me rest framework ko bhi register krna hae
+
+
+INSTALLED_APPS = [
+    ...
+     "corsheaders",
+    "rest_framework",
+    "products",
+]
+
+also 
+add this in 
+MIDDLEWARE = [
+    "corsheaders.middleware.CorsMiddleware",
+    "django.middleware.common.CommonMiddleware",
+    ...
+]
+
+phr model banaoge data base me 
+
+
+
+

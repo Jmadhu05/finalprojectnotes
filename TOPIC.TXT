@@ -1,0 +1,15 @@
+python:-
+
+ python classes (oops)
+python function(decorator,recursion,scope,GENERATORS,regEx)
+ 
+
+
+
+HOST KARNE KE BAAD DATABASE KAHA DEKHE 
+
+CSS:- ANIMATIONS,PAGINATION,flexbox,grid
+
+SQL:- SUBQUERY,CASE NULL FUNCTIONS,FOREIGN KEY ,INDEX,VIEWS,joins,Database backup
+
+advance javascript

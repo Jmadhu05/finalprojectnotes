@@ -1,0 +1,41 @@
+react 
+
+sbse phle folder ko  vscode me open krenge fir  cmd me (npm create vite@latest my-react-app -- --template react
+)
+chalyenge 
+
+src file me app.jsx me ham function banate hai or src ke andr hi component bante hai usme aalg aalg file bante hai  ek file me 
+sirf ek hi function create hoga dursa function banane ke liye hame dusri file create krni hogi or un sbhi ko app.jsx ek andr se ham baki 
+ke function ko chlayenge 
+
+main.jsx me app.jsx chalta hai jo hamari website ko show krta hai 
+
+app.jsx(import Head from "./Component/Head"
+import Middle from "./Component/Middle"
+import Footer from "./Component/Footer"
+
+
+export default function Data(){
+  return (
+    <div>
+      <Head/>
+      <Middle/>
+      <Footer/>
+    </div>
+  )
+
+}
+)
+
+main.jsx(import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import Data from './App.jsx'
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <Data />
+  </StrictMode>,
+)
+)
+
+
